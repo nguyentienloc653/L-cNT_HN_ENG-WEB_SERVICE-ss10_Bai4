@@ -1,0 +1,78 @@
+2026-05-25T15:15:05.962+07:00  INFO 15992 --- [Bai4_ss9] [restartedMain] c.example.bai4_ss9.Bai4Ss9Application    : Starting Bai4Ss9Application using Java 17.0.12 with PID 15992 (D:\BaiTapBenRIKKEIEDU\web sevice\session9\Bai4_ss9\build\classes\java\main started by Loc Nguyen in D:\BaiTapBenRIKKEIEDU\web sevice\session9\Bai4_ss9)
+2026-05-25T15:15:05.965+07:00  INFO 15992 --- [Bai4_ss9] [restartedMain] c.example.bai4_ss9.Bai4Ss9Application    : No active profile set, falling back to 1 default profile: "default"
+2026-05-25T15:15:06.017+07:00  INFO 15992 --- [Bai4_ss9] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-25T15:15:06.017+07:00  INFO 15992 --- [Bai4_ss9] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-25T15:15:06.618+07:00  INFO 15992 --- [Bai4_ss9] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-25T15:15:06.637+07:00  INFO 15992 --- [Bai4_ss9] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 10 ms. Found 0 JPA repository interfaces.
+2026-05-25T15:15:07.064+07:00  INFO 15992 --- [Bai4_ss9] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-25T15:15:07.076+07:00  INFO 15992 --- [Bai4_ss9] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-25T15:15:07.076+07:00  INFO 15992 --- [Bai4_ss9] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-25T15:15:07.121+07:00  INFO 15992 --- [Bai4_ss9] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1103 ms
+2026-05-25T15:15:07.298+07:00  INFO 15992 --- [Bai4_ss9] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-25T15:15:07.366+07:00  INFO 15992 --- [Bai4_ss9] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-25T15:15:07.856+07:00  INFO 15992 --- [Bai4_ss9] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-25T15:15:07.894+07:00  INFO 15992 --- [Bai4_ss9] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-25T15:15:08.262+07:00  INFO 15992 --- [Bai4_ss9] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1135fd0e
+2026-05-25T15:15:08.264+07:00  INFO 15992 --- [Bai4_ss9] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-25T15:15:08.317+07:00  WARN 15992 --- [Bai4_ss9] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-25T15:15:08.337+07:00  INFO 15992 --- [Bai4_ss9] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/bai4_ss9?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: bai4_ss9/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-25T15:15:08.771+07:00  INFO 15992 --- [Bai4_ss9] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-25T15:15:08.780+07:00  INFO 15992 --- [Bai4_ss9] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T15:15:08.828+07:00  WARN 15992 --- [Bai4_ss9] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-25T15:15:09.176+07:00  INFO 15992 --- [Bai4_ss9] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-25T15:15:09.182+07:00  INFO 15992 --- [Bai4_ss9] [restartedMain] c.example.bai4_ss9.Bai4Ss9Application    : Started Bai4Ss9Application in 3.624 seconds (process running for 4.469)
+2026-05-25T15:16:00.644+07:00  INFO 15992 --- [Bai4_ss9] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-25T15:16:00.758+07:00  INFO 15992 --- [Bai4_ss9] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-25T15:16:00.762+07:00  INFO 15992 --- [Bai4_ss9] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T15:16:00.766+07:00  INFO 15992 --- [Bai4_ss9] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-25T15:16:00.772+07:00  INFO 15992 --- [Bai4_ss9] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-25T15:26:54.316+07:00  INFO 1016 --- [Bai4_ss9] [restartedMain] c.example.bai4_ss9.Bai4Ss9Application    : Starting Bai4Ss9Application using Java 17.0.12 with PID 1016 (D:\BaiTapBenRIKKEIEDU\web sevice\session9\Bai4_ss9\build\classes\java\main started by Loc Nguyen in D:\BaiTapBenRIKKEIEDU\web sevice\session9\Bai4_ss9)
+2026-05-25T15:26:54.320+07:00  INFO 1016 --- [Bai4_ss9] [restartedMain] c.example.bai4_ss9.Bai4Ss9Application    : The following 1 profile is active: "prod"
+2026-05-25T15:26:54.358+07:00  INFO 1016 --- [Bai4_ss9] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-25T15:26:54.359+07:00  INFO 1016 --- [Bai4_ss9] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-25T15:26:54.907+07:00  INFO 1016 --- [Bai4_ss9] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-25T15:26:54.924+07:00  INFO 1016 --- [Bai4_ss9] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 10 ms. Found 0 JPA repository interfaces.
+2026-05-25T15:26:55.314+07:00  INFO 1016 --- [Bai4_ss9] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-25T15:26:55.327+07:00  INFO 1016 --- [Bai4_ss9] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-25T15:26:55.327+07:00  INFO 1016 --- [Bai4_ss9] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-25T15:26:55.368+07:00  INFO 1016 --- [Bai4_ss9] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1009 ms
+2026-05-25T15:26:55.515+07:00  INFO 1016 --- [Bai4_ss9] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-25T15:26:55.569+07:00  INFO 1016 --- [Bai4_ss9] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-25T15:26:56.003+07:00  INFO 1016 --- [Bai4_ss9] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-25T15:26:56.033+07:00  INFO 1016 --- [Bai4_ss9] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-25T15:26:56.285+07:00  INFO 1016 --- [Bai4_ss9] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@f808ba7
+2026-05-25T15:26:56.287+07:00  INFO 1016 --- [Bai4_ss9] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-25T15:26:56.334+07:00  WARN 1016 --- [Bai4_ss9] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-25T15:26:56.351+07:00  INFO 1016 --- [Bai4_ss9] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/bai4_ss9?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: bai4_ss9/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-25T15:26:56.713+07:00  INFO 1016 --- [Bai4_ss9] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-25T15:26:56.720+07:00  INFO 1016 --- [Bai4_ss9] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T15:26:56.769+07:00  WARN 1016 --- [Bai4_ss9] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-25T15:26:57.110+07:00  INFO 1016 --- [Bai4_ss9] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-25T15:26:57.115+07:00  INFO 1016 --- [Bai4_ss9] [restartedMain] c.example.bai4_ss9.Bai4Ss9Application    : Started Bai4Ss9Application in 3.186 seconds (process running for 3.812)
+2026-05-25T15:27:38.144+07:00  INFO 1016 --- [Bai4_ss9] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-25T15:27:38.267+07:00  INFO 1016 --- [Bai4_ss9] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-25T15:27:38.271+07:00  INFO 1016 --- [Bai4_ss9] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T15:27:38.274+07:00  INFO 1016 --- [Bai4_ss9] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-25T15:27:38.280+07:00  INFO 1016 --- [Bai4_ss9] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
